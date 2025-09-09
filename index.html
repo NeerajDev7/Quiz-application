@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QUIZ APPLICATION</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1> WELCOME TO JAVA SCRIPT ONLINE QUIZ</h1>
+    <h2> TEST YOUR JAVA SCRIPT KNOWLEDGE</h2>
+    <section id="quiz-container">
+        <div id="quiz-questions">
+            <!-- Questions will be loaded here by JavaScript -->
+        </div>
+        <div id="navigation-buttons">
+            <button id="previous-btn" disabled>Previous</button>
+            <button id="next-btn">Next</button>
+            <button id="submit-btn" style="display: none;">Submit Quiz</button>
+        </div>
+        <div id="result-container" style="display: none;">
+            <h3>Your Score: <span id="score">0</span></h3>
+            <p id="feedback"></p>
+            <button id="restart-btn">Restart Quiz</button>
+        </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>
